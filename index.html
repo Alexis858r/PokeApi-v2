@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pokédex</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Pokédex</h1>
+    <input type="text" id="searchInput" placeholder="Buscar por nombre o número..." />
+    <select id="typeFilter">
+      <option value="">Todos los tipos</option>
+    </select>
+  </header>
+
+  <main>
+    <div id="loader">Cargando...</div>
+    <div id="errorBox"></div>
+    <div id="pokemonGrid" class="pokemon-grid"></div>
+    <div id="pagination" class="pagination"></div>
+  </main>
+
+  <!-- Modal -->
+  <div id="detailModal" class="modal-overlay">
+    <div class="modal-panel">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
